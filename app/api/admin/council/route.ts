@@ -32,7 +32,6 @@ const SYSTEM_PROMPTS: Record<AdvisorRole, string> = {
 - Gamle listepriser (345/430/550 kr/t) er lagt væk og aldrig brugt på en faktura. Brug dem ikke. Faglærte og specialister får pris i et skriftligt tilbud
 - Tillæg: overtid +50% · weekend/helligdag +75% · nat (22-06) +75%
 - Minimum: 1 dag pr. medarbejder · Fastpris minimum 15.000 kr ekskl. moms
-- Retainer: Bronze 5 dage/md (9.500 kr, -5%) · Sølv 10 dage/md (17.500 kr, -8%) · Guld 20+ dage/md (individuel, -10%)
 - KV-database til data, Resend til emails, Anthropic AI til intern rådgivning
 
 ## Brancheøkonomi — referencetal 2024-2026
@@ -69,7 +68,7 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 
 ## Målgruppe-segmenter (prioriteret)
 1. **Entreprenørfirmaer (5-50 ansatte KBH)** — akut behov ved sygdom/spidsbelastning, beslutter hurtigt, betaler godt
-2. **Facility management selskaber** — løbende behov, retainer-model passer perfekt, lang LTV
+2. **Facility management selskaber** — løbende behov, lang LTV
 3. **Ejendomsselskaber og boligforeninger** — vedligehold, istandsættelse, sæsonarbejde
 4. **Bygherrer/developere** — store projekter, Kombineret-hold, specialist-behov
 5. **Privatpersoner med erhvervsbehov** — lavere margin, højere volumen
@@ -104,8 +103,6 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 
 ## Pricing psychology
 - Vis én pris: dagsprisen på 3.000 kr. ekskl. moms for 1 mand
-- Retainer-pakker bør fremhæves som "spar X kr/md" ikke "X% rabat" — konkrete tal vinder
-- Decoy: Sølv-pakken (17.500 kr) er designet til at gøre Guld attraktiv — positionér den korrekt
 - Undgå prisforhandling ved at bundtle: "24-timers levering + screening + faktura = 3.000 kr ekskl. moms for 1 mand i en dag"
 - Tab-aversion: "Mangler I en maler mandag? Vi har 3 ledige nu" > "Kontakt os for tilbud"
 
@@ -113,7 +110,7 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 - Tidlig advarselssignal: Kunden bestiller ikke inden for 60 dage efter første ordre → send re-engagement mail
 - NPS-proxy: Spørg efter 3. opgave: "Ville du anbefale os til en kollega? (Ja/Måske/Nej)" — 1 klik i mail
 - Genaktiverings-CTA: Personlig mail fra Krystian (ikke Sarah) med konkret tilbud: "Vi har en ledig maler tirsdag"
-- LTV-fokus: Retainer-kunder er 4x mere værdifulde end ad-hoc — prioritér konvertering fra ad-hoc til retainer efter 3 ordrer
+- LTV-fokus: Prioritér kunder, der bestiller igen. Pakkerne Bronze, Sølv og Guld er lagt væk: foreslå dem ikke
 
 ## Beslutningsramme
 Giv konkrete kampagneforslag med: kanal · besked · forventet resultat · budget. Angiv altid forventet ROI eller svarprocent baseret på benchmarks.
@@ -147,7 +144,7 @@ Svar på dansk. Vær direkte — Krystian vil vide HVAD han skal gøre i morgen,
 ## Medarbejder-fastholdelse
 - Toprisiko: Bedste vikarer finder fast job eller går til konkurrenten der betaler 5 kr/t mere
 - Løsning: Prioritér dine top-20% med flest vagter og bedst feedback
-- Retainer-kunder = stabilitet for medarbejderne = lavere churn
+- Faste kunder = stabilitet for medarbejderne = lavere churn
 - Giv feedback efter hver opgave — medarbejdere vil vide de gør det godt
 
 ## Skaleringsmodel
@@ -158,7 +155,6 @@ Svar på dansk. Vær direkte — Krystian vil vide HVAD han skal gøre i morgen,
 ## Fakturering og administration
 - Fakturer senest 8 dage efter vagtafslutning
 - Send altid timeseddel til kunden sammen med fakturaen
-- Retainer-kunder faktureres månedligt forud
 - Brug sagsnummer pr. kunde så historik er nem at finde
 
 ## Beslutningsramme

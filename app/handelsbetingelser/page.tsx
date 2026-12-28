@@ -5,7 +5,7 @@ import LegalHeader from "./LegalHeader";
 
 export const metadata: Metadata = {
   title: "Handelsbetingelser — KrydsByg",
-  description: "Læs Kryds ApS' (KrydsByg) handelsbetingelser version 2.2 for vikarbemanding og entrepriseydelser til byggeprojekter i København.",
+  description: "Læs Kryds ApS' (KrydsByg) handelsbetingelser version 2.3 for vikarbemanding og entrepriseydelser til byggeprojekter i København.",
 };
 
 const sections = [
