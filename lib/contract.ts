@@ -70,7 +70,7 @@ export const ACCEPT_LABEL =
    KUNDEKONTRAKT — vilkår for leje af vikar
 ===================================================== */
 
-export const CUSTOMER_CONTRACT_VERSION = "v2-2026-08";
+export const CUSTOMER_CONTRACT_VERSION = "v3-2026-12";
 
 export function getCustomerContractPoints(customerName: string): ContractPoint[] {
   const safeName = customerName.trim() || "[kundens navn/virksomhed]";
@@ -108,8 +108,8 @@ export function getCustomerContractPoints(customerName: string): ContractPoint[]
       body: "Reklamation over udført arbejde eller mandskab skal ske skriftligt til Kontakt@KrydsByg.com senest 3 hverdage efter opgavens afslutning. Berettigede reklamationer afhjælpes ved omlevering af mandskab eller forholdsmæssigt afslag i prisen efter Kryds' valg.",
     },
     {
-      title: "9. Solohvervningsforbud",
-      body: "Kunden må ikke i en periode på 6 måneder efter sidste arbejdsdag ansætte eller indgå aftaler direkte med en vikar, som Kryds har stillet til rådighed, uden for Kryds' system. Overtrædelse udløser en konventionalbod på kr. 50.000 pr. overtrædelse, dog mindst svarende til 3 måneders fakturerede ydelser for den pågældende vikar.",
+      title: "9. Ansættelse af vikaren",
+      body: "Kunden må gerne ansætte en vikar, når udsendelsen er slut. Kryds kan i den forbindelse kræve en rimelig betaling af Kunden for sit arbejde med udsendelse, ansættelse og uddannelse af vikaren, jf. vikarlovens § 4.",
     },
     {
       title: "10. Tavshedspligt og persondata",

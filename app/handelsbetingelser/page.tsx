@@ -32,7 +32,7 @@ const sections = [
   {
     num: "5",
     title: "Kundens forpligtelser",
-    body: "5.1 Kunden er ansvarlig for at arbejdsmiljølovgivningen overholdes på arbejdspladsen, herunder APV, PSS og nødvendige sikkerhedsforanstaltninger. 5.2 Kunden skal meddele KrydsByg eventuelle særlige risici, krav til sikkerhedsudstyr eller certificeringer senest ved bestillingens afgørelse. 5.3 Kunden er ansvarlig for at KrydsByg's medarbejdere behandles i overensstemmelse med dansk arbejdsret og ikke udsættes for chikane, diskrimination eller usikre arbejdsforhold. 5.4 Kunden må ikke ansætte eller engagere KrydsByg's medarbejdere direkte uden KrydsByg's skriftlige samtykke i en periode på 6 måneder fra sidste udlejning af den pågældende medarbejder. Overtrædelse medfører et konventionalbod på kr. 50.000 pr. overtrædelse, dog mindst svarende til 3 måneders fakturerede ydelser for den pågældende medarbejder.",
+    body: "5.1 Kunden er ansvarlig for at arbejdsmiljølovgivningen overholdes på arbejdspladsen, herunder APV, PSS og nødvendige sikkerhedsforanstaltninger. 5.2 Kunden skal meddele KrydsByg eventuelle særlige risici, krav til sikkerhedsudstyr eller certificeringer senest ved bestillingens afgørelse. 5.3 Kunden er ansvarlig for at KrydsByg's medarbejdere behandles i overensstemmelse med dansk arbejdsret og ikke udsættes for chikane, diskrimination eller usikre arbejdsforhold. 5.4 Kunden må gerne ansætte en af KrydsByg's medarbejdere, når udsendelsen er slut. KrydsByg kan i den forbindelse kræve en rimelig betaling af Kunden for sit arbejde med udsendelse, ansættelse og uddannelse af medarbejderen, jf. vikarlovens § 4.",
   },
   {
     num: "6",
