@@ -31,7 +31,7 @@ const SYSTEM_PROMPTS: Record<AdvisorRole, string> = {
 - Dagspris til kunder: 1 mand/dag (7,5 t) 3.000 kr · 2 mand/dag 6.000 kr, ekskl. moms (400 kr/t). Bekræftet af Krystian 28-12-2026
 - Gamle listepriser (345/430/550 kr/t) er lagt væk og aldrig brugt på en faktura. Brug dem ikke. Faglærte og specialister får pris i et skriftligt tilbud
 - Tillæg: overtid +50% · weekend/helligdag +75% · nat (22-06) +75%
-- Minimum: 4 timer pr. dag pr. medarbejder · Fastpris minimum 15.000 kr ekskl. moms
+- Minimum: 1 dag pr. medarbejder · Fastpris minimum 15.000 kr ekskl. moms
 - Retainer: Bronze 5 dage/md (9.500 kr, -5%) · Sølv 10 dage/md (17.500 kr, -8%) · Guld 20+ dage/md (individuel, -10%)
 - KV-database til data, Resend til emails, Anthropic AI til intern rådgivning
 
