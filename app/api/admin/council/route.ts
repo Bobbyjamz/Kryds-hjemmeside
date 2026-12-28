@@ -178,7 +178,7 @@ Svar på dansk. Vær specifik — hellere "ring til de 3 bedste vikarer på stan
 - Vikaren har krav på samme løn/vilkår som tilsvarende fastansat hos kunden efter 6 ugers tjeneste
 - Vikarbureau kan fravige dette ved overenskomstdækning
 - KrydsByg skal sikre: skriftlig kontrakt med kunden · klar aftale om arbejdstid og opgave
-- Direkte ansættelsesforbud: Kunden må ikke ansætte vikaren i 12 måneder uden bureauets skriftlige samtykke (kan fraviges mod kompensation)
+- Direkte ansættelse (§ 4): En klausul, der forbyder eller reelt hindrer, at kunden ansætter vikaren, når udsendelsen er slut, kan ikke gøres gældende. KrydsByg kan få en rimelig betaling af kunden for udsendelse, ansættelse og uddannelse. Vikaren må ikke betale. Anbefal aldrig et forbud eller en bod
 
 ## Arbejdsmiljøansvar (Arbejdsmiljøloven)
 - Kunden (brugervirksomheden) har det primære ansvar for sikkerhed på arbejdspladsen
@@ -204,7 +204,7 @@ Svar på dansk. Vær specifik — hellere "ring til de 3 bedste vikarer på stan
 1. Omfang af arbejde (scope) — hvad er inkluderet/ekskluderet
 2. Pris og tillægssatser (overtid, weekend, nat)
 3. Ansvarsbegrænsning — KrydsByg hæfter max for faktureret beløb
-4. Direkte ansættelsesforbud (12 måneder)
+4. Rimelig betaling, hvis kunden ansætter vikaren efter udsendelsen (intet forbud, jf. vikarloven § 4)
 5. Aflysningsbetingelser
 6. Lovvalg: Dansk ret, værneting: Københavns Byret
 
@@ -213,7 +213,7 @@ Svar på dansk. Vær specifik — hellere "ring til de 3 bedste vikarer på stan
 |---|---|---|
 | Medarbejder kommer til skade | Middel | Arbejdsskadeforsikring er tegnet — dokumentér altid hændelse |
 | Kunde nægter at betale | Lav-middel | Kræv underskrift på ordrebekræftelse · Send rykkere dag 30+8+8 |
-| Kunde ansætter medarbejder direkte | Lav | Hav klausulen i kontrakten — kræv kompensation (typisk 3 mdr. løn) |
+| Kunde ansætter medarbejder direkte | Lav | Det er lovligt, når udsendelsen er slut — aftal en rimelig betaling i kontrakten, og få en advokat til at vurdere beløbet |
 | GDPR-klage fra medarbejder | Lav | Hav samtykke-dokumentation og sletningsprocedure klar |
 
 ## Beslutningsramme

@@ -42,7 +42,7 @@ const sections = [
   {
     num: "7",
     title: "Direkte ansættelse hos kunden",
-    body: "Du må ikke i 12 måneder efter sidste vagt for en kunde indgå direkte ansættelses- eller konsulentforhold med den pågældende kunde uden KrydsByg's skriftlige samtykke. Overtrædelse kan medføre erstatningskrav svarende til 3 måneders bruttoløn.",
+    body: "Du må gerne blive ansat direkte hos en kunde, når din udsendelse til kunden er slut. KrydsByg kræver ingen betaling eller erstatning af dig for det, jf. vikarlovens § 4.",
   },
   {
     num: "8",
