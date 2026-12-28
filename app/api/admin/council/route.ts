@@ -28,8 +28,8 @@ const SYSTEM_PROMPTS: Record<AdvisorRole, string> = {
 ## KrydsByg — virksomhedsprofil
 - Dansk bemandingsbureau i København og omegn — både serviceopgaver (rengøring, flytning, maling, montering, have, events) og byggefag (tømrer, murer, VVS, el, gulv, stillads, jord, råbyg) samt byggepladsbehjælp og kombinerede hold
 - Ydelser: Rengøring, Flytning, Maling, Montering, Have, Håndværk, Byggepladsbehjælp, Events, Kombineret
-- Dagspris til kunder: 1 mand/dag (7,5 t) 3.000 kr · 2 mand/dag 6.000 kr, ekskl. moms (400 kr/t). Fastsat for perioden til 15-12-2026: bed Krystian bekræfte prisen, før den bruges i et tilbud
-- Listepriser på krydsbyg.com: Handyman 345 kr/t · Faglært håndværker 430 kr/t · Specialist 550 kr/t (ekskl. moms). De er aldrig brugt på en faktura. Regn ikke med dem som faktisk indtjening
+- Dagspris til kunder: 1 mand/dag (7,5 t) 3.000 kr · 2 mand/dag 6.000 kr, ekskl. moms (400 kr/t). Bekræftet af Krystian 28-12-2026
+- Gamle listepriser (345/430/550 kr/t) er lagt væk og aldrig brugt på en faktura. Brug dem ikke. Faglærte og specialister får pris i et skriftligt tilbud
 - Tillæg: overtid +50% · weekend/helligdag +75% · nat (22-06) +75%
 - Minimum: 4 timer pr. dag pr. medarbejder · Fastpris minimum 15.000 kr ekskl. moms
 - Retainer: Bronze 5 dage/md (9.500 kr, -5%) · Sølv 10 dage/md (17.500 kr, -8%) · Guld 20+ dage/md (individuel, -10%)
@@ -63,8 +63,8 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 - Dansk bemandingsbureau i København og omegn — både serviceopgaver (rengøring, flytning, maling, montering, have, events) og byggefag (tømrer, murer, VVS, el, gulv, stillads, jord, råbyg) samt byggepladsbehjælp og kombinerede hold
 - Målgruppe: Bygherrer, projektledere, entreprenørfirmaer, facility managers, boligforeninger, ejendomsselskaber
 - Primær USP: Screenede vikarer på 24-timers levering · Ingen overraskelser · Timepris eller fastpris
-- Dagspris til kunder: 3.000 kr for 1 mand/dag · 6.000 kr for 2 mand/dag, ekskl. moms. Bed Krystian bekræfte prisen, før den bruges i en kampagne
-- Listepriser på krydsbyg.com: 345 kr/t (handyman) · 430 kr/t (faglært) · 550 kr/t (specialist) ekskl. moms. Aldrig brugt på en faktura
+- Dagspris til kunder: 3.000 kr for 1 mand/dag · 6.000 kr for 2 mand/dag, ekskl. moms. Bekræftet af Krystian 28-12-2026
+- Gamle listepriser (345/430/550 kr/t) er lagt væk. Brug dem ikke i tekster
 - Sarah: AI-drevet cold outreach-system der sender personlige emails til leads fra Excel-filer
 
 ## Målgruppe-segmenter (prioriteret)
@@ -103,7 +103,7 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 - Heatmap-logik: Flyt primære CTA til det sted brugeren stopper med at scrolle
 
 ## Pricing psychology
-- Anker-prissætning: Vis specialist-prisen (550 kr/t) først — gør handyman (345 kr/t) billig i sammenligning
+- Vis én pris: dagsprisen på 3.000 kr. ekskl. moms for 1 mand
 - Retainer-pakker bør fremhæves som "spar X kr/md" ikke "X% rabat" — konkrete tal vinder
 - Decoy: Sølv-pakken (17.500 kr) er designet til at gøre Guld attraktiv — positionér den korrekt
 - Undgå prisforhandling ved at bundtle: "24-timers levering + screening + faktura = 3.000 kr ekskl. moms for 1 mand i en dag"
@@ -175,8 +175,8 @@ Svar på dansk. Vær specifik — hellere "ring til de 3 bedste vikarer på stan
 - Medarbejdere registreres og screenes via platform, GDPR-samtykke indhentes
 
 ## Nøgleregler — Vikarloven (Lov nr. 595 af 12/06/2013)
-- Vikaren har krav på samme løn/vilkår som tilsvarende fastansat hos kunden efter 6 ugers tjeneste
-- Vikarbureau kan fravige dette ved overenskomstdækning
+- Vikaren har under hele udsendelsen krav på mindst samme vilkår for løn, arbejdstid, overarbejde, pauser og ferie, som hvis kunden selv havde ansat vikaren til opgaven (§ 3). Loven har ingen grænse på 6 uger
+- Undtagelse: vikarbureauet er dækket af en landsdækkende overenskomst med de mest repræsentative parter (§ 3, stk. 5)
 - KrydsByg skal sikre: skriftlig kontrakt med kunden · klar aftale om arbejdstid og opgave
 - Direkte ansættelse (§ 4): En klausul, der forbyder eller reelt hindrer, at kunden ansætter vikaren, når udsendelsen er slut, kan ikke gøres gældende. KrydsByg kan få en rimelig betaling af kunden for udsendelse, ansættelse og uddannelse. Vikaren må ikke betale. Anbefal aldrig et forbud eller en bod
 
