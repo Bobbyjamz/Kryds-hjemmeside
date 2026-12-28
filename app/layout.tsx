@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "KrydsByg — Stærke hænder til håndværk & byggeri i København",
     description:
-      "Hurtige vikarer til rengøring, flytning, maling, montering, have, håndværk og byggeplads. Leveringstid: 24 timer. Timepris fra 345 kr/t ekskl. moms.",
+      "Hurtige vikarer til rengøring, flytning, maling, montering, have, håndværk og byggeplads. Leveringstid: 24 timer. Dagspris 3.000 kr. ekskl. moms for 1 mand.",
     url: "https://krydsbyg.com",
     siteName: "KrydsByg",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "KrydsByg — Stærke hænder til håndværk & byggeri i København" }],

@@ -19,14 +19,14 @@ function CheckIcon() {
 const FAQ_ITEMS = [
   {
     q: "Hvad er minimumsbestilling?",
-    a: "4 timer pr. dag pr. medarbejder ved timepris. Fastpris-projekter har et minimum på kr. 15.000 ekskl. moms.",
+    a: "1 dag pr. medarbejder ved dagspris. Fastpris-projekter har et minimum på kr. 15.000 ekskl. moms.",
   },
   {
     q: "Hvornår gælder overtids- og tillægssatser?",
-    a: "Overtid (efter 8 timer): +50%. Weekend og helligdage: +75%. Natarbejde (22:00–06:00): +75%. Alle satser beregnes på den aftalte timepris.",
+    a: "Overtid (efter 8 timer): +50%. Weekend og helligdage: +75%. Natarbejde (22:00–06:00): +75%. Tillæg beregnes af kr. 400 pr. time, medmindre andet står i tilbuddet.",
   },
   {
-    q: "Hvad er inkluderet i timeprisen?",
+    q: "Hvad er inkluderet i dagsprisen?",
     a: "Arbejdskraft og koordinering. Vi medbringer basalt håndværktøj som standard. Bygherren/kunden står selv for arbejdsskadeforsikring, materialer, lift og stilladser — vi leverer kun personalet. Har du behov for specialværktøj ud over normen, er du velkommen til at give besked på forhånd, så afklarer vi om det er muligt.",
   },
   {
@@ -69,21 +69,21 @@ export default function PriserClient() {
             {/* Model A — Timepris */}
             <div className="bg-gray border border-[rgba(242,238,230,0.07)] rounded-[2px] p-10 max-[900px]:p-6">
               <p className="font-condensed font-bold text-[11px] tracking-[.22em] uppercase text-yellow mb-2">Model A</p>
-              <h2 className="font-condensed font-black text-[26px] uppercase tracking-[.02em] text-cream mb-6">Timepris</h2>
+              <h2 className="font-condensed font-black text-[26px] uppercase tracking-[.02em] text-cream mb-6">Dagspris</h2>
 
               <table className="w-full mb-6 text-[14px]">
                 <tbody>
                   <tr className="border-b border-[rgba(242,238,230,0.07)]">
-                    <td className="py-3 text-muted">Handyman</td>
-                    <td className="py-3 text-right font-condensed font-bold text-cream">kr. 345/t</td>
+                    <td className="py-3 text-muted">1 mand pr. dag (7,5 timer)</td>
+                    <td className="py-3 text-right font-condensed font-bold text-cream">kr. 3.000</td>
                   </tr>
                   <tr className="border-b border-[rgba(242,238,230,0.07)]">
-                    <td className="py-3 text-muted">Faglært håndværker</td>
-                    <td className="py-3 text-right font-condensed font-bold text-cream">kr. 430/t</td>
+                    <td className="py-3 text-muted">2 mand pr. dag</td>
+                    <td className="py-3 text-right font-condensed font-bold text-cream">kr. 6.000</td>
                   </tr>
                   <tr>
-                    <td className="py-3 text-muted">Specialist</td>
-                    <td className="py-3 text-right font-condensed font-bold text-cream">kr. 550/t</td>
+                    <td className="py-3 text-muted">Faglærte og specialister</td>
+                    <td className="py-3 text-right font-condensed font-bold text-cream">Pris i tilbud</td>
                   </tr>
                 </tbody>
               </table>
@@ -95,7 +95,7 @@ export default function PriserClient() {
                 <li className="flex justify-between"><span>Natarbejde (22:00–06:00)</span><span className="text-cream font-bold">+75%</span></li>
               </ul>
 
-              <p className="text-[12px] text-muted mb-8">Minimum 4 timer pr. dag pr. medarbejder. Alle priser ekskl. moms.</p>
+              <p className="text-[12px] text-muted mb-8">Dagsprisen gælder flytning, montering, oprydning og indvendigt vedligehold. Minimum 1 dag. Tillæg beregnes af kr. 400 pr. time. Alle priser ekskl. moms.</p>
 
               <Link href="/#contract" className="block text-center font-condensed font-extrabold text-[13px] tracking-[.12em] uppercase border border-[rgba(242,238,230,.25)] text-cream hover:border-yellow hover:text-yellow py-3 rounded-[2px] no-underline transition-colors">
                 Send forespørgsel
