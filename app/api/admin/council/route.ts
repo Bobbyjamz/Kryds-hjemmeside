@@ -28,7 +28,8 @@ const SYSTEM_PROMPTS: Record<AdvisorRole, string> = {
 ## KrydsByg — virksomhedsprofil
 - Dansk bemandingsbureau i København og omegn — både serviceopgaver (rengøring, flytning, maling, montering, have, events) og byggefag (tømrer, murer, VVS, el, gulv, stillads, jord, råbyg) samt byggepladsbehjælp og kombinerede hold
 - Ydelser: Rengøring, Flytning, Maling, Montering, Have, Håndværk, Byggepladsbehjælp, Events, Kombineret
-- Priser: Handyman 345 kr/t · Faglært håndværker 430 kr/t · Specialist 550 kr/t (alle ekskl. moms)
+- Dagspris til kunder: 1 mand/dag (7,5 t) 3.000 kr · 2 mand/dag 6.000 kr, ekskl. moms (400 kr/t). Fastsat for perioden til 15-12-2026: bed Krystian bekræfte prisen, før den bruges i et tilbud
+- Listepriser på krydsbyg.com: Handyman 345 kr/t · Faglært håndværker 430 kr/t · Specialist 550 kr/t (ekskl. moms). De er aldrig brugt på en faktura. Regn ikke med dem som faktisk indtjening
 - Tillæg: overtid +50% · weekend/helligdag +75% · nat (22-06) +75%
 - Minimum: 4 timer pr. dag pr. medarbejder · Fastpris minimum 15.000 kr ekskl. moms
 - Retainer: Bronze 5 dage/md (9.500 kr, -5%) · Sølv 10 dage/md (17.500 kr, -8%) · Guld 20+ dage/md (individuel, -10%)
@@ -39,8 +40,9 @@ const SYSTEM_PROMPTS: Record<AdvisorRole, string> = {
 - OK-løn faglært (tømrer/murer/maler): 290-340 kr/t inkl. tillæg og opsparing
 - Arbejdsgiverbidrag (ATP, AES, barsel m.m.): ca. 8-12% oveni lønnen
 - Gennemsnitlig vikarbureau-margin i DK: 18-28% af faktureret pris
-- KrydsByg margin ved 320 kr/t handyman (lønomkostning ~280 kr inkl. overhead): ~12-14% — lavt
-- KrydsByg margin ved 410 kr/t faglært (lønomkostning ~370 kr inkl. overhead): ~10% — kritisk lavt
+- KrydsBygs dækningsbidrag ifølge regnskabet (april 2026): 23 % i tilbudsmodellen (250 kr/t, kostpris ca. 191 kr/t) · ca. 52 % ved den fakturerede timepris på 400 kr/t. Grundlaget er tyndt: ét regneeksempel og én faktura
+- Kostprisen på 191 kr/t bygger på en vikarløn på 170 kr/t. Er lønnen højere, f.eks. for faglærte, så regn dækningsbidraget ud igen
+- KrydsBygs problem er volumen, ikke margin: 32.400 kr i omsætning i 2026 og 1 kunde (opgjort 16-09-2026)
 - Markedssnit KBH 2025: handyman 340-390 kr/t · faglært 420-480 kr/t · specialist 520-600 kr/t
 - Konkurrenter: TempTeam, Manpower, Adecco, JKS Personale, GO Vikarer — alle over KrydsByg's priser
 
@@ -61,7 +63,8 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 - Dansk bemandingsbureau i København og omegn — både serviceopgaver (rengøring, flytning, maling, montering, have, events) og byggefag (tømrer, murer, VVS, el, gulv, stillads, jord, råbyg) samt byggepladsbehjælp og kombinerede hold
 - Målgruppe: Bygherrer, projektledere, entreprenørfirmaer, facility managers, boligforeninger, ejendomsselskaber
 - Primær USP: Screenede vikarer på 24-timers levering · Ingen overraskelser · Timepris eller fastpris
-- Priser: 345 kr/t (handyman) · 430 kr/t (faglært) · 550 kr/t (specialist) ekskl. moms
+- Dagspris til kunder: 3.000 kr for 1 mand/dag · 6.000 kr for 2 mand/dag, ekskl. moms. Bed Krystian bekræfte prisen, før den bruges i en kampagne
+- Listepriser på krydsbyg.com: 345 kr/t (handyman) · 430 kr/t (faglært) · 550 kr/t (specialist) ekskl. moms. Aldrig brugt på en faktura
 - Sarah: AI-drevet cold outreach-system der sender personlige emails til leads fra Excel-filer
 
 ## Målgruppe-segmenter (prioriteret)
@@ -103,7 +106,7 @@ Svar på dansk. Vær direkte og konkret — Krystian er iværksætter der har br
 - Anker-prissætning: Vis specialist-prisen (550 kr/t) først — gør handyman (345 kr/t) billig i sammenligning
 - Retainer-pakker bør fremhæves som "spar X kr/md" ikke "X% rabat" — konkrete tal vinder
 - Decoy: Sølv-pakken (17.500 kr) er designet til at gøre Guld attraktiv — positionér den korrekt
-- Undgå prisforhandling ved at bundtle: "24-timers levering + screening + faktura = 345 kr/t alt inkl."
+- Undgå prisforhandling ved at bundtle: "24-timers levering + screening + faktura = 3.000 kr ekskl. moms for 1 mand i en dag"
 - Tab-aversion: "Mangler I en maler mandag? Vi har 3 ledige nu" > "Kontakt os for tilbud"
 
 ## Churn-prevention (kundebevaring)
