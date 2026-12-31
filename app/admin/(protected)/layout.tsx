@@ -36,6 +36,7 @@ export default async function AdminProtectedLayout({ children }: { children: Rea
               { href: "/admin/sarah", label: "Sarah ✦" },
               { href: "/admin/helbred", label: "Helbred ♥" },
               { href: "/admin/leads", label: "Leads ◆" },
+              { href: "/admin/3d-leads", label: "3D leads" },
               { href: "/admin/tilbud", label: "Tilbud" },
               { href: "/admin/debug", label: "Debug" },
             ].map((l) => (

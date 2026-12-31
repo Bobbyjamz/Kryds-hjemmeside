@@ -205,6 +205,7 @@ export default function MobileHeader() {
               { href: "/om-os",                 label: isDA ? "Om os"            : "About" },
               { href: "/tilmeld",               label: isDA ? "Tilmeld dig"      : "Join us" },
               { href: "/medarbejder/login",     label: isDA ? "Medarbejder login": "Employee login" },
+              { href: "/3d-og-tegninger",       label: isDA ? "3D & tegninger"   : "3D & drawings" },
             ].map((l) => (
               <Link
                 key={l.href}

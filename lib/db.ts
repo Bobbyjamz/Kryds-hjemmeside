@@ -22,6 +22,7 @@ import type {
   LeadBotConfig,
 } from "./types";
 import { DEFAULT_LEADBOT_CONFIG } from "./types";
+import type { Lead3D, Texts3D } from "./leads3d";
 
 // ── Generic helpers ────────────────────────────────────────────────────────
 
@@ -307,4 +308,25 @@ export async function readFeedbackInsights(): Promise<LeadBotFeedbackInsights | 
 
 export async function writeFeedbackInsights(insights: LeadBotFeedbackInsights): Promise<void> {
   await kvSet(FEEDBACK_KEY, insights);
+}
+
+// ── 3D leads ──────────────────────────────────────────────────────────────
+// Egen nøgle, så Sarah og auto-outreach aldrig ser firmaerne. Ét felt pr. firma,
+// og læsefejl kastes videre: ellers kunne en tom liste blive gemt oven i den rigtige.
+
+export async function readLeads3D(): Promise<Lead3D[]> {
+  return Object.values((await redis.hgetall<Record<string, Lead3D>>("leads3d")) ?? {});
+}
+export async function readLead3D(id: string): Promise<Lead3D | null> {
+  return redis.hget<Lead3D>("leads3d", id);
+}
+export async function saveLeads3D(leads: Lead3D[]): Promise<void> {
+  if (leads.length === 0) return;
+  await redis.hset("leads3d", Object.fromEntries(leads.map((l) => [l.id, l])));
+}
+export async function readTexts3D(): Promise<Texts3D | null> {
+  return redis.get<Texts3D>("leads3d-tekster");
+}
+export async function saveTexts3D(texts: Texts3D): Promise<void> {
+  await redis.set("leads3d-tekster", texts);
 }

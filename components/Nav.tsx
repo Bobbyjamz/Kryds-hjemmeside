@@ -160,6 +160,12 @@ export default function Nav() {
             </Link>
           </li>
 
+          <li className="max-[900px]:hidden">
+            <Link href="/3d-og-tegninger" className="font-condensed font-semibold text-[13px] tracking-[.12em] uppercase text-muted no-underline whitespace-nowrap transition-colors hover:text-yellow">
+              {t("nav_3d")}
+            </Link>
+          </li>
+
           {/* Toggle switches — desktop */}
           <li className="max-[900px]:hidden flex items-center gap-[8px]">
             <ThemeToggle />
@@ -223,6 +229,7 @@ export default function Nav() {
               { href: "/priser",                 label: t("nav_priser") },
               { href: "/om-os",                  label: t("nav_om_os") },
               { href: "/medarbejder/registrer",  label: lang === "da" ? "Bliv medarbejder" : "Join us" },
+              { href: "/3d-og-tegninger",        label: t("nav_3d") },
             ].map(({ href, label }) => {
               const active = pathname === href || (href !== "/" && pathname?.startsWith(href));
               return (

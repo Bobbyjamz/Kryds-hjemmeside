@@ -574,3 +574,42 @@ input[type="date"]::-webkit-date-and-time-value {
     transform: none !important;
   }
 }
+
+/* ================================================
+   /3d-og-tegninger — BYGGEANIMATION
+   Mørk scene i begge temaer, så farverne er skrevet fast.
+   ================================================ */
+.build-stage { position: relative; background: #161613; color: #F2EEE6; overflow: hidden; height: min(100svh, 900px); min-height: 640px; }
+.build-stage::after { content: ""; position: absolute; inset: auto 0 0; height: 150px; background: linear-gradient(transparent, #161613 62%); pointer-events: none; }
+.build-canvas { position: absolute; inset: 66px 0 0; width: 100%; height: calc(100% - 66px); display: block; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity 400ms ease; }
+.build-canvas[data-ready], .build-fallback { opacity: 1; }
+.build-canvas:active { cursor: grabbing; }
+.build-fallback { left: 42%; width: 56%; background: #FBFAF6; top: 110px; height: calc(100% - 210px); }
+.build-copy { position: absolute; z-index: 1; left: max(52px, calc((100vw - 1240px) / 2)); top: calc(50% + 14px); transform: translateY(-54%); width: min(32vw, 430px); pointer-events: none; }
+.build-copy a { pointer-events: auto; }
+.build-copy h1 { font-family: var(--font-barlow-condensed), sans-serif; font-weight: 900; font-size: clamp(44px, 5.4vw, 80px); line-height: .95; text-transform: uppercase; letter-spacing: -.01em; }
+.build-copy h1 span { color: #F5C400; }
+.build-copy p { font-size: 18px; line-height: 1.6; color: #C9C5BB; margin: 22px 0 30px; }
+.build-call { color: #F2EEE6; border-color: rgba(255,255,255,.4); }
+.build-steps { position: absolute; z-index: 1; left: max(52px, calc((100vw - 1240px) / 2)); right: max(52px, calc((100vw - 1240px) / 2)); bottom: 26px; display: flex; gap: 14px; align-items: flex-end; }
+.build-steps button { flex: 1; min-height: 44px; text-align: left; font-family: var(--font-barlow-condensed), sans-serif; font-weight: 700; font-size: 17px; color: #A9A69C; transition: color 150ms ease; }
+.build-steps button[aria-current="step"] { color: #F2EEE6; }
+.build-steps button:focus-visible { outline: 2px solid #F5C400; outline-offset: 4px; }
+.build-steps .build-replay { flex: 0 0 auto; color: #F5C400; padding-left: 12px; }
+.build-bar { display: block; height: 3px; margin-bottom: 9px; background: rgba(255,255,255,.2); }
+.build-bar span { display: block; height: 100%; background: #F5C400; transform: scaleX(0); transform-origin: left; }
+@media (hover: hover) and (pointer: fine) {
+  .build-steps button:hover { color: #F2EEE6; }
+  .build-call:hover { color: #F5C400; border-color: #F5C400; }
+}
+@media (max-width: 900px) {
+  .build-stage { height: auto; min-height: 0; display: flex; flex-direction: column; padding: 28px 20px 18px; }
+  .build-copy { position: static; transform: none; width: auto; order: 0; }
+  .build-copy p { font-size: 17px; margin: 14px 0 20px; }
+  .build-canvas { position: relative; order: 1; width: calc(100% + 40px); margin: 8px -20px 0; height: min(88vw, 520px); inset: auto; }
+  .build-stage::after { content: none; }
+  .build-fallback { top: auto; }
+  .build-steps { position: static; order: 2; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .build-steps button { font-size: 15px; }
+  .build-steps .build-replay { flex-basis: 100%; padding-left: 0; }
+}

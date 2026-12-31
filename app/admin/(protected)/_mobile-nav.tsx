@@ -8,6 +8,7 @@ import AdminControls from "./_admin-controls";
 const NAV_ITEMS = [
   { href: "/admin",              label: "Dashboard",    icon: "⊞" },
   { href: "/admin/leads",        label: "Leads",        icon: "◆" },
+  { href: "/admin/3d-leads",     label: "3D leads",     icon: "◇" },
   { href: "/admin/sarah",        label: "Sarah",        icon: "✦" },
   { href: "/admin/helbred",      label: "Helbred",      icon: "♥" },
   { href: "/admin/council",      label: "Council",      icon: "▲" },

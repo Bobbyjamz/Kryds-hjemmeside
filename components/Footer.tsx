@@ -11,6 +11,7 @@ export default function Footer() {
     { labelKey: "footer_svc_1", href: "/#services" },
     { labelKey: "footer_svc_2", href: "/#services" },
     { labelKey: "footer_svc_3", href: "/#services" },
+    { labelKey: "footer_svc_3d", href: "/3d-og-tegninger" },
     { labelKey: "footer_svc_4", href: "/priser" },
     { labelKey: "footer_svc_5", href: "/tilmeld" },
   ];

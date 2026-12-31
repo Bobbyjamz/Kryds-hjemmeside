@@ -5,6 +5,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // NAV
     nav_om_os: "Om os",
     nav_ydelser: "Ydelser",
+    nav_3d: "3D & tegninger",
     nav_priser: "Priser",
     nav_tilmeld: "Tilmeld dig",
     nav_medarbejder: "Medarbejder",
@@ -261,6 +262,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     footer_svc_1: "Byggeprojekter",
     footer_svc_2: "Flytte & montere",
     footer_svc_3: "Events & scener",
+    footer_svc_3d: "3D og tegninger",
     footer_svc_4: "Priser",
     footer_svc_5: "Tilmeld som medarbejder",
     footer_company: "Virksomhed",
@@ -554,6 +556,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // NAV
     nav_om_os: "About",
     nav_ydelser: "Services",
+    nav_3d: "3D & drawings",
     nav_priser: "Pricing",
     nav_tilmeld: "Join us",
     nav_medarbejder: "Employee",
@@ -809,6 +812,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     footer_svc_1: "Construction projects",
     footer_svc_2: "Moving & mounting",
     footer_svc_3: "Events & stages",
+    footer_svc_3d: "3D and drawings",
     footer_svc_4: "Pricing",
     footer_svc_5: "Join as employee",
     footer_company: "Company",
